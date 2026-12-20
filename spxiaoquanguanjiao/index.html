@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp小圈管教_小圈sp实践指南_小圈主贝关系入门</title>
+<meta name="description" content="sp小圈管教主题站：了解小圈sp实践边界、主贝关系沟通、安全备忘与黑话词汇，只讲自愿与尊重，提供入门自检清单。">
+<meta name="keywords" content="sp小圈管教,小圈sp实践,小圈主贝关系,小圈sp入门,小圈sp安全,小圈黑话">
+<meta name="author" content="sp小圈管教">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://sp-xiaoquan.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="sp小圈管教_小圈sp实践指南_小圈主贝关系入门">
+<meta property="og:description" content="认识sp小圈管教：从自愿共识、沟通流程到安全边界与黑话词汇，一份克制、务实的小圈sp实践入门说明。">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b3a5b'/%3E%3Cpath d='M16 34c6-12 26-12 32 0' stroke='%23e6b566' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23e6b566'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1c2233;
+  --ink-2:#3d4761;
+  --ink-3:#6b7791;
+  --brand:#2b3a5b;
+  --brand-2:#3d5a80;
+  --accent:#c98a3f;
+  --accent-soft:#f6e6cd;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --line:#dfe4ef;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,34,51,.08);
+  --shadow-hover:0 14px 34px rgba(28,34,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{width:34px;height:34px;flex:0 0 34px}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.3rem;line-height:1;color:var(--brand);cursor:pointer}
+.nav{display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.45rem .72rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600}
+.nav a:hover{background:#eef1f8;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{background:linear-gradient(150deg,#22304d 0%,#2f4468 45%,#3f5c85 100%);color:#eef2fa;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-8vw;width:36vw;height:36vw;border-radius:50%;background:radial-gradient(circle,rgba(230,181,102,.28),transparent 68%)}
+.hero-inner{max-width:1180px;margin:0 auto;padding:4.2rem 1.1rem 3.6rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:#f0c07b}
+.hero p{color:#cfd9ea;font-size:1.02rem;max-width:38rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#f0c07b;border:1px solid rgba(240,192,123,.45);padding:.28rem .8rem;border-radius:999px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#2a1d09;box-shadow:0 8px 20px rgba(201,138,63,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,138,63,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef2fa;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.17)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:84px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats small{color:#a9b7d0;font-size:.82rem}
+
+/* Sections */
+main{display:block}
+.section{padding:3.6rem 0}
+.section-alt{background:var(--surface)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.section-head{max-width:66ch;margin-bottom:2rem}
+.section-head h2{font-size:1.68rem;margin:0 0 .55rem;color:var(--brand);letter-spacing:.4px}
+.section-head h2::before{content:"";display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:50%;margin-right:.55rem;vertical-align:middle}
+.section-head p{color:var(--ink-3);margin:0}
+h3{font-size:1.15rem;margin:0 0 .5rem;color:var(--ink)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cbd6ea}
+.card h3{margin-top:.1rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0 0}
+.card-icon{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:#96601c;display:grid;place-items:center;font-size:1.25rem;font-weight:800;margin-bottom:.8rem}
+.card-tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.5px;color:#96601c;background:var(--accent-soft);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* Filter bar */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;flex:1 1 260px;min-width:220px;box-shadow:var(--shadow)}
+.search-box input{border:none;background:none;font:inherit;font-size:.94rem;flex:1;outline:none;color:var(--ink);min-width:0}
+.search-box input::placeholder{color:#98a3ba}
+.search-box span{color:var(--ink-3);font-size:.95rem}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:active{transform:scale(.97)}
+.result-note{font-size:.88rem;color:var(--ink-3);margin:0 0 1rem}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* Article list */
+.article-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;gap:.5rem}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.article-card .meta{font-size:.78rem;color:var(--ink-3);letter-spacing:.4px}
+.article-card h3{margin:0;font-size:1.08rem}
+.article-card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:.8rem;border-top:1px solid var(--line)}
+.act{background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.18s ease}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.is-liked{border-color:var(--accent);color:#96601c;background:var(--accent-soft)}
+.act.is-saved{border-color:#3f7a56;color:#2c5b3e;background:#dff0e5}
+.act.is-copied{border-color:var(--brand);color:var(--brand);background:#e7ecf6}
+
+/* Checklist / process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;display:grid;place-items:center;box-shadow:0 4px 12px rgba(43,58,91,.3)}
+.step h3{margin-top:.7rem;font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0}
+
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.65rem;align-items:flex-start;background:#f8fafd;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:#2c5b3e;font-weight:800;flex:0 0 1.1rem}
+
+/* Split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover)}
+.split img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split ul li{margin:.45rem 0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem}
+.faq-q:hover{background:#f7f9fd}
+.faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-item[open] .faq-a{padding-bottom:1rem}
+
+/* Glossary */
+.glossary{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.term{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow)}
+.term b{display:block;color:var(--brand);font-size:.98rem}
+.term span{font-size:.87rem;color:var(--ink-2)}
+
+/* Comment */
+.comment-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-box textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;padding:.8rem;font:inherit;font-size:.94rem;resize:vertical;background:#fbfcfe;color:var(--ink)}
+.comment-box textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(61,90,128,.14)}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.comment-list li{background:#f8fafd;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.93rem;color:var(--ink-2)}
+.comment-list li strong{color:var(--brand);font-size:.85rem;display:block}
+
+/* Footer */
+.site-footer{background:#1b2438;color:#b8c4da;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#b8c4da;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#8693ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.legal{font-size:.82rem;color:#8693ac;line-height:1.9}
+
+/* Toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#1c2233;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.32);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(20,26,40,.6);display:none;place-items:center;padding:1.2rem;z-index:95}
+.modal.show{display:grid}
+.modal-panel{background:var(--surface);border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 28px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto}
+.modal-panel h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-panel p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0}
+.modal-close{background:none;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font:inherit;font-size:.86rem;color:var(--ink-2);cursor:pointer;margin-top:1rem}
+
+#toTop{position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(28,34,51,.3);opacity:0;pointer-events:none;transition:.22s ease;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.1rem 2.8rem}
+  .hero h1{font-size:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .glossary{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;gap:.2rem;display:none;box-shadow:0 14px 30px rgba(28,34,51,.12)}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;font-size:1rem}
+  .hero h1{font-size:1.72rem}
+  .section{padding:2.6rem 0}
+  .section-head h2{font-size:1.4rem}
+  .grid-3,.grid-2,.steps,.glossary,.split,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .header-inner{padding:.6rem .8rem}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="sp小圈管教 首页">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2b3a5b"/><path d="M16 34c6-12 26-12 32 0" stroke="#e6b566" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="32" cy="46" r="4" fill="#e6b566"/></svg>
+      <span>sp小圈管教</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">认识小圈</a>
+      <a href="#boundary">实践边界</a>
+      <a href="#guides" class="active">入门指南</a>
+      <a href="#safety">安全备忘</a>
+      <a href="#glossary">黑话词汇</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">自愿 · 共识 · 尊重</span>
+      <h1 id="heroTitle">sp小圈管教：把<strong>边界与沟通</strong>讲清楚的小圈sp实践指南</h1>
+      <p>「sp小圈管教」关注的不是道具与话术，而是一段关系里最基础的三件事：双方都清楚自己在做什么、随时可以说不、以及说完之后仍然被认真对待。这里整理小圈sp实践中的共识流程、主贝关系沟通方式、安全备忘与常见黑话，帮助新进入小圈的人少走弯路。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#guides">阅读入门指南</a>
+        <a class="btn btn-ghost" href="#boundary">先看实践边界</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>6</b><small>核心板块</small></div>
+        <div><b>12</b><small>篇实践笔记</small></div>
+        <div><b>9</b><small>常用黑话</small></div>
+        <div><b>4</b><small>安全自检</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=70" alt="摊开的笔记本与钢笔，记录sp小圈管教中的沟通与边界清单" loading="eager" width="1000" height="750">
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="aboutTitle">什么是sp小圈管教</h2>
+      <p>小圈sp实践是一类在同好圈子里相对小众的亲密关系实践，核心是设定规则、约定后果、并在彼此同意的范围内执行。理解它，先要理解它不是什么。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">01</div>
+        <h3>先有共识，再有实践</h3>
+        <p>小圈sp管教的起点永远是明确同意。双方在开始前需要谈清楚内容、强度、时长、安全词与中止方式，任何模糊地带都应当先补上，而不是靠"到时候再说"。</p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">02</div>
+        <h3>主贝关系靠沟通维系</h3>
+        <p>小圈主贝关系里，主导的一方负责节奏与照顾，被带领的一方承担坦诚表达的责任。角色不等于权力失衡，任何一方感到不适都可以立刻暂停。</p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">03</div>
+        <h3>安全与尊严优先</h3>
+        <p>小圈sp安全的第一原则是身体健康与心理尊严不被忽略。事前检查、事中观察、事后复盘，三步缺一不可，这比任何道具都重要。</p>
+      </article>
+    </div>
+    <div class="split" style="margin-top:2.4rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="两个人隔着桌面交谈，代表小圈主贝关系中的平等沟通与共识确认" loading="lazy" width="900" height="620">
+      </figure>
+      <div>
+        <h3>小圈sp入门，先建立三条底层认知</h3>
+        <ul>
+          <li><strong>这是关系实践，不是表演。</strong>网上流传的片段往往省略了沟通与善后，跟着照做最容易出问题。</li>
+          <li><strong>节奏要慢。</strong>第一次见面以交谈和信息核对为主，不宜直接进入实践环节。</li>
+          <li><strong>中止权永远有效。</strong>安全词一旦说出即刻停止，事后不追问、不施压、不回看当天是否"装"。 </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boundary" aria-labelledby="boundaryTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="boundaryTitle">sp小圈管教的实践边界</h2>
+      <p>边界不是限制体验，而是让体验得以持续的前提。以下四步流程，适用于小圈sp实践中的绝大多数场景。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>事前约定</h3>
+        <p>用文字或口头方式列清范围：可接受的项目、不可接受的项目、时长、强度上限、安全词和退出姿势，双方各自复述一遍确认。</p>
+      </article>
+      <article class="step">
+        <h3>现场确认</h3>
+        <p>开始前再问一次"现在继续吗"，并确认身体状态、情绪状态和是否有饮酒用药。身体不适或情绪低潮，当天直接取消。</p>
+      </article>
+      <article class="step">
+        <h3>過程观察</h3>
+        <p>保持对呼吸、表情、肢体的观察，同时留出定期停顿的节点。安全词之外，任何形式的犹豫都用"暂停"处理。</p>
+      </article>
+      <article class="step">
+        <h3>事后复盘</h3>
+        <p>结束后做照顾与复盘，补充水分、温敷、平复情绪，并把这次的感受写下来，作为下一次调整约定的依据。</p>
+      </article>
+    </div>
+    <div class="grid grid-2" style="margin-top:2rem">
+      <article class="card">
+        <span class="card-tag">该做的</span>
+        <h3>把"说不"变成容易说出口的事</h3>
+        <p>提前约定一个清晰、容易说出的安全词，并约定听到之后立刻停止、不再试探。可以同时约定一个"减速词"，用于强度过高但还想继续时使用，这会显著降低小圈sp沟通中的紧张感。</p>
+      </article>
+      <article class="card">
+        <span class="card-tag">不该做的</span>
+        <h3>避免用沉默当作同意</h3>
+        <p>不回应不等于默许。在sp小圈管教里，沉默、迟疑、玩笑道歉都应当被当作需要进一步确认的信号。真正成熟的实践者，会主动放慢节奏去问清楚。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="guides" aria-labelledby="guidesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="guidesTitle">入门指南与专题笔记</h2>
+      <p>使用下方搜索与标签筛选，快速找到你需要的小圈sp实践内容。每篇都标注归类，便于按主题连续阅读。</p>
+    </div>
+    <div class="tools">
+      <label class="search-box" for="searchInput">
+        <span aria-hidden="true">🔍</span>
+        <input id="searchInput" type="search" placeholder="搜索：共识、复盘、安全词、边界……" autocomplete="off">
+      </label>
+      <div role="group" aria-label="标签筛选" style="display:flex;gap:.5rem;flex-wrap:wrap">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="沟通" type="button">沟通</button>
+        <button class="chip" data-filter="安全" type="button">安全</button>
+        <button class="chip" data-filter="黑话" type="button">黑话</button>
+        <button class="chip" data-filter="复盘" type="button">复盘</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite"></p>
+    <div class="grid grid-3" id="articleGrid">
+      <article class="article-card" data-tags="沟通">
+        <span class="card-tag">沟通</span>
+        <div class="meta">2026-11-26 · 入门篇</div>
+        <h3>主贝关系怎么开始：第一场对谈的六个问题</h3>
+        <p>从彼此的了解程度、期待强度到不可触碰的底线，这六个问题可以在一小时内把大部分误解挡在门外。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">36</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="安全">
+        <span class="card-tag">安全</span>
+        <div class="meta">2026-11-18 · 安全篇</div>
+        <h3>小圈sp安全清单：开始前要确认的八件事</h3>
+        <p>皮肤状况、用物清洁、场地隐私、手机电量与联络人约定，这些细节决定了一次实践能否安心结束。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">52</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="黑话">
+        <span class="card-tag">黑话</span>
+        <div class="meta">2026-11-09 · 词汇篇</div>
+        <h3>小圈黑话速查：主、贝、道具与边界的叫法</h3>
+        <p>圈内交流常用词的通俗解释，帮助新人听懂对话，同时提醒哪些话不该随便套用在现实关系里。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">41</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="复盘">
+        <span class="card-tag">复盘</span>
+        <div class="meta">2026-10-30 · 复盘篇</div>
+        <h3>实践之后的谈话：复盘该聊什么</h3>
+        <p>复盘不是打分，而是把情绪曲线和身体反应说出来。一份可直接照念的复盘提纲，让收尾更稳妥。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">28</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="沟通">
+        <span class="card-tag">沟通</span>
+        <div class="meta">2026-10-21 · 入门篇</div>
+        <h3>安全词与减速词怎么设计才好用</h3>
+        <p>好的安全词应当短、清晰、不易被误读。本文给出三套设计思路和演练方法，以及为什么演练比记住更重要。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">47</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="安全">
+        <span class="card-tag">安全</span>
+        <div class="meta">2026-10-12 · 安全篇</div>
+        <h3>线上认识、线下见面：小圈交友的分寸感</h3>
+        <p>公共场所首次见面、告知同行好友、保留联络记录，这些做法与圈内身份无关，是基本的自我保护常识。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">63</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="黑话">
+        <span class="card-tag">黑话</span>
+        <div class="meta">2026-09-28 · 词汇篇</div>
+        <h3>"接管"与"规则"：主贝关系里的相处方式</h3>
+        <p>规则清单的本质是双方共同商定的生活协议，而不是单方面命令。本文解释规则生效与失效的常见情形。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">33</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="复盘">
+        <span class="card-tag">复盘</span>
+        <div class="meta">2026-09-15 · 复盘篇</div>
+        <h3>情绪回落期的照顾：善后不只是温敷</h3>
+        <p>实践后情绪起伏常见，陪伴、饮水、安静的谈话环境和明确"今天到此为止"的结语，都能让回落更平稳。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">39</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="沟通">
+        <span class="card-tag">沟通</span>
+        <div class="meta">2026-09-02 · 入门篇</div>
+        <h3>被拒绝之后：小圈sp实践中的回应方式</h3>
+        <p>任何人都可以拒绝任何提议。学会平静接受拒绝、不追问理由、不推销自己，是进入小圈的基本礼仪。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">44</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="安全">
+        <span class="card-tag">安全</span>
+        <div class="meta">2026-08-22 · 安全篇</div>
+        <h3>道具清洁与存放：被忽略的日常环节</h3>
+        <p>木质、皮革、织物各有不同的清洁与保养方式，混放与潮湿是最常见的问题来源，这里给出简明做法。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">25</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="黑话">
+        <span class="card-tag">黑话</span>
+        <div class="meta">2026-08-10 · 词汇篇</div>
+        <h3>圈内社交的隐形规则：不打听身份信息</h3>
+        <p>小圈社交默认保护彼此的隐私，不追问真实姓名、单位与住址，也不把私下谈话未经允许转述给第三个人。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">30</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tags="复盘">
+        <span class="card-tag">复盘</span>
+        <div class="meta">2026-07-29 · 复盘篇</div>
+        <h3>把约定写成文字：一份可修改的关系协议</h3>
+        <p>用一页文档写清规则、后果、有效期和修改方式，每三个月重读一次。文字能解决记忆偏差带来的大量争议。</p>
+        <div class="card-actions">
+          <button class="act like" type="button" aria-pressed="false">👍 赞 <span class="like-count">58</span></button>
+          <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" type="button">🔗 复制链接</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有找到匹配的内容，试着换一个关键词，或点击「全部」查看所有笔记。</p>
+  </div>
+</section>
+
+<section class="section" id="safety" aria-labelledby="safetyTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="safetyTitle">小圈sp安全备忘与自检</h2>
+      <p>以下四项自检建议每次实践前默读一遍。它们看起来琐碎，但正是小圈sp安全的实际落点。</p>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <ul class="checklist">
+          <li>双方都清楚今晚的项目、强度上限和结束时间，没有任何一方处在信息劣势。</li>
+          <li>安全词与减速词已经演练过，说出口之后能立刻停下，不需要解释。</li>
+          <li>场地隐私、用物清洁、饮水与温敷准备到位，手机保持有电。</li>
+          <li>情绪与身体状况良好，未饮酒、未服用影响判断的药物。</li>
+          <li>结束后有明确的照顾安排，并约定一个安静的时间做复盘。</li>
+        </ul>
+      </div>
+      <div>
+        <p style="color:var(--ink-2)">小圈sp实践的成熟度，往往体现在"敢停"的能力上。愿意在气氛最高时喊停、愿意因为对方一句话放弃整场计划的人，才会被长期信任。相反，把安全词当摆设、把"忍一忍"当默契的做法，会在不知不觉中消耗掉关系里最珍贵的部分。</p>
+        <p style="color:var(--ink-2)">如果你在过程中察觉自己开始用讨好换取平静，或反过来通过强度维持掌控感，这通常是一个提醒：需要停下来补充沟通，而不是加大剂量。小圈主贝关系的健康程度，与强度没有正相关，与坦诚有。</p>
+        <div class="card" style="margin-top:1rem">
+          <h3>何时应当直接取消</h3>
+          <p>身体有不适、情绪明显低落、当天喝了酒、对约定内容出现犹豫、或者对方迟迟不肯确认安全词——任何一条成立，都建议改期。改期不丢人，出问题才麻烦。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="glossary" aria-labelledby="glossaryTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="glossaryTitle">小圈黑话速查</h2>
+      <p>词汇只是沟通工具。了解含义可以帮助你听懂圈内对话，但不要让术语替代真实交流。</p>
+    </div>
+    <div class="glossary">
+      <div class="term"><b>主</b><span>关系中负责规则设定与执行节奏的一方，需承担沟通与照顾责任。</span></div>
+      <div class="term"><b>贝</b><span>与主相对的称呼，承担表达感受与感受节奏的责任。</span></div>
+      <div class="term"><b>安全词</b><span>预先约定的中止信号，一旦说出即刻停止，不容讨论。</span></div>
+      <div class="term"><b>减速词</b><span>用于强度过高但希望继续时的信号，提示降低节奏。</span></div>
+      <div class="term"><b>规则清单</b><span>双方商定的生活约定，写明内容、期限与修改方式。</span></div>
+      <div class="term"><b>复盘</b><span>实践后的交流环节，重点是感受与调整，而非评价。</span></div>
+      <div class="term"><b>善后</b><span>结束后的照顾，包括饮水、温敷、情绪安抚与陪伴。</span></div>
+      <div class="term"><b>边界表</b><span>列明可接受与不可接受项目的表单，建议书面留存。</span></div>
+      <div class="term"><b>中止权</b><span>任何一方在任何时刻暂停或结束的绝对权利。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faqTitle">常见问题</h2>
+      <p>关于sp小圈管教，新人最常问到的几个问题，答案尽量简短直接。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小圈sp管教和角色扮演有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>角色扮演偏重情境与表演，小圈sp更偏重关系中的规则、沟通与承担。实际中两者可能交叠，但presses小圈sp实践的核心始终是事前共识与中止权，而不是演出效果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">第一次见面一定要实践吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>完全不必。建议第一次只谈不实践，核对彼此的边界表与期待，确认安全词和联络方式。很多关系在第二次甚至更晚才开始，这恰恰是稳妥的做法。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">安全词用普通词还是特殊词？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>选短、清晰、在紧张状态下也能说出口的词，最好避开对话中高频出现的词。特殊词不天然优于普通词，关键是双方都演练过、都能在压力下准确使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">结束之后情绪很低落，正常吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>情绪回落是常见现象。善后阶段保持陪伴、补充水分与食物、安排一段没有压力的安静时间，通常可以平稳过渡。若低落持续较久，应减少强度并增加沟通。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">对方不守约定，我应该怎么办？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先中止当前实践并明确表达不适，再决定是否继续这段关系。遵守约定是小圈主贝关系的基本前提，反复越过边界的人不值得继续协商。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="discuss" aria-labelledby="discussTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="discussTitle">读者交流与投稿</h2>
+      <p>欢迎分享你的实践心得或补充建议。所有留言需遵守基本礼貌与隐私保护，不涉及身份信息与具体地点。</p>
+    </div>
+    <div class="comment-box">
+      <h3>留下你的看法</h3>
+      <label for="commentText" style="font-size:.88rem;color:var(--ink-3)">内容建议围绕沟通方式、安全做法与复盘经验</label>
+      <textarea id="commentText" placeholder="写下你的经验或问题，发布后会显示在下方列表……"></textarea>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.9rem;align-items:center">
+        <button class="btn btn-primary" type="button" id="postComment">发布留言</button>
+        <button class="act" type="button" id="openModal">查看本站说明</button>
+        <button class="act" type="button" id="shareBtn">🔗 分享本页</button>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li><strong>匿名读者 · 2026-11-28</strong>把边界表写成文档这个做法很实用，之前靠记忆总是出现偏差，改成文字之后争议少了很多。</li>
+        <li><strong>匿名读者 · 2026-11-20</strong>安全词真的要演练，第一次紧张到说不出选定的词，后来换成更顺口的才有效。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>sp小圈管教</h4>
+        <p class="legal">本页围绕 sp小圈管教 主题整理沟通方式、实践边界、安全备忘与黑话词汇，倡导自愿、平等、可中止的交流原则。内容仅作信息参考，不构成任何具体行为指导。</p>
+      </div>
+      <div>
+        <h4>版块导航</h4>
+        <ul>
+          <li><a href="#about">认识小圈</a></li>
+          <li><a href="#boundary">实践边界</a></li>
+          <li><a href="#guides">入门指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全相关</h4>
+        <ul>
+          <li><a href="#safety">安全备忘</a></li>
+          <li><a href="#glossary">黑话词汇</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#discuss">读者交流</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 sp小圈管教 · 小圈sp实践与主贝关系入门参考</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">关于本站与投稿说明</h3>
+    <p>本站以 sp小圈管教 为主题，整理小圈sp实践中的共识流程、主贝关系沟通方式、安全备忘与黑话词汇，供新入圈的朋友参考阅读。</p>
+    <p>站内内容强调自愿、平等与随时中止的权利。若你希望投稿分享实践心得，请围绕沟通、安全与复盘三个方向撰写，避免涉及真实身份信息与具体地点。</p>
+    <p>所有留言与投稿均默认匿名展示，编辑组会核对是否符合交流守则后收录。</p>
+    <button class="modal-close" type="button" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://sp-xiaoquan.example/#website",
+      "url":"https://sp-xiaoquan.example/",
+      "name":"sp小圈管教",
+      "description":"sp小圈管教主题站：小圈sp实践边界、主贝关系沟通、安全备忘与黑话词汇参考。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://sp-xiaoquan.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://sp-xiaoquan.example/#org",
+      "name":"sp小圈管教",
+      "url":"https://sp-xiaoquan.example/",
+      "description":"整理小圈sp实践中的共识、沟通与安全内容，倡导自愿与尊重。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"小圈sp管教和角色扮演有什么区别？","acceptedAnswer":{"@type":"Answer","text":"角色扮演偏重情境与表演，小圈sp更偏重关系中的规则、沟通与承担。核心始终是事前共识与中止权。"}},
+        {"@type":"Question","name":"第一次见面一定要实践吗？","acceptedAnswer":{"@type":"Answer","text":"不必。建议第一次只谈不实践，核对边界表与期待，确认安全词和联络方式后再考虑后续。"}},
+        {"@type":"Question","name":"安全词用普通词还是特殊词？","acceptedAnswer":{"@type":"Answer","text":"选短、清晰、紧张时也能说出口的词，并确保双方演练过，比词的特别程度更重要。"}},
+        {"@type":"Question","name":"结束之后情绪很低落，正常吗？","acceptedAnswer":{"@type":"Answer","text":"情绪回落较常见。保持陪伴、补水与安静时间通常可以平稳过渡；若持续低落应降低强度并增加沟通。"}},
+        {"@type":"Question","name":"对方不守约定，我应该怎么办？","acceptedAnswer":{"@type":"Answer","text":"先中止当前实践并明确表达不适，再决定是否继续这段关系。反复越过边界不值得继续协商。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip[data-filter]');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var emptyState=document.getElementById('emptyState');
+  var resultNote=document.getElementById('resultNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchFilter=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var ok=matchFilter&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyState.classList.toggle('show',shown===0);
+    resultNote.textContent='共 '+shown+' 篇笔记'+(currentFilter==='all'?'':' · 标签：'+currentFilter)+(kw?' · 关键词：'+searchInput.value.trim():'');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('#articleGrid .article-card').forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var saveBtn=card.querySelector('.save');
+    var copyBtn=card.querySelector('.copy');
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var countEl=likeBtn.querySelector('.like-count');
+        var n=parseInt(countEl.textContent,10)||0;
+        var liked=likeBtn.classList.toggle('is-liked');
+        likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+        countEl.textContent=liked?n+1:n-1;
+        showToast(liked?'已点赞':'已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        var saved=saveBtn.classList.toggle('is-saved');
+        saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+        saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+        showToast(saved?'已加入收藏':'已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click',function(){
+        var url=location.href.split('#')[0]+'#'+(card.id||'guides');
+        navigator.clipboard&&navigator.clipboard.writeText(url).then(function(){
+          copyBtn.classList.add('is-copied');
+          copyBtn.textContent='✓ 已复制';
+          showToast('链接已复制到剪贴板');
+          setTimeout(function(){copyBtn.classList.remove('is-copied');copyBtn.textContent='🔗 复制链接';},1800);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 留言发布 */
+  var commentText=document.getElementById('commentText');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('postComment').addEventListener('click',function(){
+    var val=commentText.value.trim();
+    if(val.length<4){showToast('请至少写下四个字');return;}
+    var li=document.createElement('li');
+    var strong=document.createElement('strong');
+    strong.textContent='匿名读者 · 2026-12-03';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li,commentList.firstChild);
+    commentText.value='';
+    showToast('留言已发布，感谢分享');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'sp小圈管教',url:url}).then(function(){
+        showToast('分享成功');
+      }).catch(function(){});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可粘贴分享');
+      });
+    }else{
+      showToast('请复制地址栏链接进行分享');
+    }
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('infoModal');
+  document.getElementById('openModal').addEventListener('click',function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
